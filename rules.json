@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "version": "2.8.2-b9",
-  "gameVersion": "哈基米 2.8.2 beta9",
-  "updatedAt": "2026-12-30",
-  "note": "基于 125 套 2.8.2 高深配装数据与 beta9 词条图鉴；含全部 106 条图鉴词条，已收录 NF-7035700:0（切换武器随机属攻）。",
+  "version": "2.8.2-b14",
+  "gameVersion": "哈基米 2.8.2 beta14",
+  "updatedAt": "2026-12-31",
+  "note": "适配 2.8.2 beta10-beta14：1) 武器大师防反流大爆发，将强化防御反击/防反按血量增伤升入 T2；2) 少年得志购物流崛起，商店多售稀有升入 T2；3) 隐士水镜处决改版，解除法祷与致命一击/嘉豪之路的互斥判定；4) 放宽延长魔法祷告时间出 T4；5) 同步图鉴改名「装备三面以上同类盾时，提升血量上限」。",
   "effects": {
     "NF-outpost-growth:0": "任务：据点讨伐",
     "NF-outpost-health-growth:0": "任务：大教堂与锻造村",
@@ -46,7 +46,7 @@
     "NF-self-prayer-attack:0": "使用魔法或祷告将辅助效果附加在自己身上时，提升物理攻击力与强韧度",
     "NF-ultimate-attack:0": "发动绝招时提升攻击力",
     "NF-ultimate-max-hp:0": "发动绝招时提升血量上限",
-    "NF-three-shields-hp:0": "装备三面以上盾时，提升血量上限",
+    "NF-three-shields-hp:0": "装备三面以上同类盾时，提升血量上限",
     "NF-three-catalysts-fp:0": "装备三件以上法器时，提升专注值上限",
     "NQ-forge-road:0": "任务：锻造之路",
     "NF-ultimate-full-attack:0": "绝招量表满时，提升攻击力",
@@ -163,7 +163,10 @@
       "NF-knockback-defense:0",
       "NF-6040300:0",
       "NF-shop-free-refresh:0",
+      "NF-shop-more:0",
       "NF-6030600:0",
+      "NF-6040100:0",
+      "NF-7150000:0",
       "NF-ailment-buildup:0",
       "NF-7000800:0"
     ],
@@ -182,8 +185,7 @@
       "NF-7035700:0",
       "NF-7006000:0",
       "NF-6611001:0",
-      "NF-7001000:0",
-      "NF-7006400:0"
+      "NF-7001000:0"
     ],
     "primaryOutput": [
       "NF-6611200:0",
@@ -332,7 +334,6 @@
       "right": [
         "allMeleeWeap",
         "guardCounter",
-        "critBuild",
         "potAtk",
         "physMeleeExtra"
       ]
