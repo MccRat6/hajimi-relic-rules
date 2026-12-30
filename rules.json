@@ -1,0 +1,446 @@
+{
+  "schemaVersion": 1,
+  "version": "2.8.2-b9",
+  "gameVersion": "哈基米 2.8.2 beta9",
+  "updatedAt": "2026-12-30",
+  "note": "基于 125 套 2.8.2 高深配装数据与 beta9 词条图鉴；含全部 106 条图鉴词条，已收录 NF-7035700:0（切换武器随机属攻）。",
+  "effects": {
+    "NF-outpost-growth:0": "任务：据点讨伐",
+    "NF-outpost-health-growth:0": "任务：大教堂与锻造村",
+    "NF-outpost-resource-growth:0": "任务：魔法师塔与寺院",
+    "NF-outpost-stamina-growth:0": "任务：要塞与遗迹",
+    "NF-outpost-status-growth:0": "任务：营地与沼泽",
+    "NF-6030600:0": "防御成功时，恢复血量并累积绝招量表",
+    "NF-6090000:0": "打倒敌人时，能累积绝招量表",
+    "NF-7035700:0": "切换武器时，提升物理攻击力并附加随机的属性攻击力",
+    "NF-7050100:0": "道具效用能扩及我方人物，并增加道具的携带上限",
+    "NF-7260900:0": "周围陷入异常状态时，持续恢复血量",
+    "NF-attack-negation:0": "减伤率降低时，偶尔会让敌人攻击失效",
+    "NF-critical-cycle:0": "使出致命一击时，能累积绝招量表、获得卢恩、提升精力的恢复速度",
+    "NF-damage-trigger-rot-enchant:0": "受到损伤时，附加异常状态腐败，并能通过攻击恢复部分血量",
+    "NF-fp-rest-madness:0": "黑夜的诅咒",
+    "NF-hit-hp:0": "攻击命中或连续攻击时，恢复血量与专注值",
+    "NF-hit-stamina:0": "攻击命中时恢复精力，并提升自己与周围我方的精力恢复速度",
+    "NF-item-support:0": "使用圣杯瓶时，连同恢复周围我方人物",
+    "NF-kill-heal-team:0": "打倒敌人时恢复自己与周围我方人物的血量",
+    "NF-passive-fp:0": "持续恢复专注值",
+    "NF-passive-hp:0": "持续恢复血量，血量偏低时缓慢恢复自己与周围我方的血量",
+    "NF-skill-charge:0": "技艺的使用次数＋１",
+    "NF-ultimate-skill-reset:0": "大量消耗绝招量表时，技艺恢复1次",
+    "NF-10001:0": "受到攻击时，能提升攻击力",
+    "NF-6600000:0": "周围陷入异常状态时，提升攻击力",
+    "NF-7006000:0": "提升双手共持、双手各持时，造成失去平衡的能力",
+    "NF-7012300:0": "血量偏低时，提升减伤率",
+    "NF-7035800:0": "附加属性攻击力时，能提升属性攻击力",
+    "NF-7037600:0": "连续攻击时，提升攻击力",
+    "NF-7037700:0": "出现异常状态量表时，能缓慢提升攻击力",
+    "NF-7080000:3": "装备三件以上短兵类时，提升攻击力",
+    "NF-7080000:0": "装备三件以上刀剑类时，提升攻击力",
+    "NF-7080000:9": "装备三件以上大剑类时，提升攻击力",
+    "NF-7080000:1": "装备三件以上斧槌与连枷类时，提升攻击力",
+    "NF-7080000:2": "装备三件以上长柄重兵类时，提升攻击力",
+    "NF-7080000:5": "装备三件以上弓弩类时，提升攻击力",
+    "NF-7150000:0": "防御反击成功时，能依照自己目前的血量提升伤害",
+    "NF-finisher-attack:0": "连击最后攻击命中时提升攻击力",
+    "NF-knockback-defense:0": "受到损伤并被弹飞时，能提升强韧度与减伤率",
+    "NF-self-prayer-attack:0": "使用魔法或祷告将辅助效果附加在自己身上时，提升物理攻击力与强韧度",
+    "NF-ultimate-attack:0": "发动绝招时提升攻击力",
+    "NF-ultimate-max-hp:0": "发动绝招时提升血量上限",
+    "NF-three-shields-hp:0": "装备三面以上盾时，提升血量上限",
+    "NF-three-catalysts-fp:0": "装备三件以上法器时，提升专注值上限",
+    "NQ-forge-road:0": "任务：锻造之路",
+    "NF-ultimate-full-attack:0": "绝招量表满时，提升攻击力",
+    "NF-skill-cooldown-defense:0": "技艺冷却期间，提升减伤率",
+    "NF-ultimate-hit-heal:0": "绝招命中敌人时，恢复血量",
+    "NF-levelup-regrant:0": "任务：定时补给",
+    "NF-pickup-extra:0": "拾取道具时，有时能多获得一个",
+    "NF-shop-more:0": "商店会多出售商品，且更容易出现稀有度较高的商品",
+    "NF-shop-free-refresh:0": "每天能免费刷新商店的商品",
+    "NF-charged-spell-guard:0": "蓄力魔法或祷告命中后，提升减伤率与强韧度",
+    "NF-bubble-shield:0": "获得可抵挡伤害的泡泡盾，复活或与赐福交互后重置",
+    "NF-flask-random-buff:0": "使用圣杯瓶后，获得随机增益",
+    "NF-ally-down-buff:0": "我方人物陷入濒死时，提升攻击力与减伤率",
+    "NF-flask-charge:0": "增加圣杯瓶的使用次数",
+    "NF-merchant-quest:0": "任务：流浪商人",
+    "NF-curse-rot-kin:0": "腐败眷属的诅咒",
+    "NF-curse-blood:0": "鲜血的诅咒",
+    "NF-curse-frost:0": "严霜的诅咒",
+    "NF-curse-sleep:0": "深眠的诅咒",
+    "NF-curse-madness:0": "癫火的诅咒",
+    "NQ-jiahao-road:0": "任务：嘉豪之路",
+    "NF-6001400:0": "提升物理攻击力",
+    "NF-6001500:0": "提升属性攻击力",
+    "NF-6040100:0": "强化防御反击",
+    "NF-6040300:0": "提高道具与投掷武器的攻击力",
+    "NF-6260000:0": "对陷入中毒的敌人，能强化攻击",
+    "NF-6260300:0": "对陷入猩红腐败的敌人，能强化攻击",
+    "NF-6260400:0": "对陷入冻伤的敌人，能强化攻击",
+    "NF-6611200:0": "强化魔法与祷告",
+    "NF-7006600:0": "提升近战攻击力",
+    "NF-7006700:0": "提升战技攻击力",
+    "NF-7040000:0": "强化轻攻击的第一记攻击",
+    "NF-7040200:0": "强化致命一击",
+    "NF-7330000:3": "提升短兵类的攻击力，并降低精力消耗",
+    "NF-7330000:0": "提升刀剑类的攻击力，并降低精力消耗",
+    "NF-7330000:9": "提升大剑类的攻击力，并降低精力消耗",
+    "NF-7330000:1": "提升斧槌与连枷类的攻击力，并降低精力消耗",
+    "NF-7330000:2": "提升长柄重兵类的攻击力，并降低精力消耗",
+    "NF-7330000:5": "提升弓弩类的攻击力，并降低精力消耗",
+    "NF-8340000:0": "强化射击，并降低伤害随距离递减的影响",
+    "NF-8660000:0": "血量偏低时，提升攻击力",
+    "NF-skill-ultimate-damage:0": "提升技艺与绝招造成的伤害",
+    "NF-ailment-buildup:0": "提升异常状态的累积",
+    "NF-strong-foe:0": "与恐怖强敌交战时，提升攻击力",
+    "NF-6002600:0": "提升属性减伤率",
+    "NF-6611001:0": "提升物理减伤率",
+    "NF-damage-reduction-all:0": "提升减伤率",
+    "NF-6610400:0": "提升血量上限",
+    "NF-6610500:0": "提升专注值上限",
+    "NF-6610600:0": "提升精力上限",
+    "NF-6611400:0": "提升圣杯瓶恢复量",
+    "NF-stat-vigor:0": "提升生命力",
+    "NF-stat-endurance:0": "提升耐力",
+    "NF-stat-mind:0": "提升集中力",
+    "NF-6003000:0": "提升对异常状态的抵抗力",
+    "NF-6610700:0": "减少专注值消耗",
+    "NF-7000800:0": "缩短技艺的冷却时间",
+    "NF-7001000:0": "提升强韧度",
+    "NF-7006400:0": "延长魔法、祷告的有效时间",
+    "NF-8220000:0": "提升防御强度",
+    "NF-8652000:0": "防御成功时，提升减伤率与强韧度",
+    "NF-economy:0": "增加获得的卢恩并减少商店购物所需卢恩",
+    "NF-ultimate-charge-rate:0": "提升绝招量表的累积",
+    "NF-rain-damage:0": "减轻被黑夜雨淋到的损伤"
+  },
+  "tiers": {
+    "t1": [
+      "NF-outpost-growth:0",
+      "NF-levelup-regrant:0",
+      "NF-6003000:0",
+      "NF-bubble-shield:0",
+      "NF-passive-hp:0",
+      "NF-6090000:0",
+      "NF-merchant-quest:0",
+      "NF-skill-charge:0",
+      "NF-7037600:0",
+      "NF-7050100:0",
+      "NF-attack-negation:0",
+      "NF-hit-stamina:0",
+      "NF-6610400:0",
+      "NF-ultimate-attack:0",
+      "NF-stat-vigor:0",
+      "NF-7035800:0",
+      "NF-hit-hp:0",
+      "NF-6611200:0"
+    ],
+    "t2": [
+      "NF-6600000:0",
+      "NF-damage-trigger-rot-enchant:0",
+      "NF-7330000:3",
+      "NF-7330000:0",
+      "NF-7330000:9",
+      "NF-7330000:1",
+      "NF-7330000:2",
+      "NF-7330000:5",
+      "NF-7260900:0",
+      "NF-damage-reduction-all:0",
+      "NF-7037700:0",
+      "NF-skill-ultimate-damage:0",
+      "NF-ultimate-full-attack:0",
+      "NF-6610600:0",
+      "NF-ultimate-skill-reset:0",
+      "NF-ultimate-max-hp:0",
+      "NF-ultimate-charge-rate:0",
+      "NF-7080000:3",
+      "NF-7080000:0",
+      "NF-7080000:9",
+      "NF-7080000:1",
+      "NF-7080000:2",
+      "NF-7080000:5",
+      "NF-7006700:0",
+      "NF-ally-down-buff:0",
+      "NQ-forge-road:0",
+      "NF-knockback-defense:0",
+      "NF-6040300:0",
+      "NF-shop-free-refresh:0",
+      "NF-6030600:0",
+      "NF-ailment-buildup:0",
+      "NF-7000800:0"
+    ],
+    "t4": [
+      "NF-outpost-stamina-growth:0",
+      "NF-outpost-status-growth:0",
+      "NF-item-support:0",
+      "NF-flask-random-buff:0",
+      "NF-flask-charge:0",
+      "NF-6260000:0",
+      "NF-6260300:0",
+      "NF-6260400:0",
+      "NF-strong-foe:0",
+      "NF-7040000:0",
+      "NF-self-prayer-attack:0",
+      "NF-7035700:0",
+      "NF-7006000:0",
+      "NF-6611001:0",
+      "NF-7001000:0",
+      "NF-7006400:0"
+    ],
+    "primaryOutput": [
+      "NF-6611200:0",
+      "NF-7006700:0",
+      "NF-skill-ultimate-damage:0",
+      "NF-ailment-buildup:0",
+      "NF-6040300:0",
+      "NF-6040100:0",
+      "NF-7040200:0",
+      "NF-8340000:0",
+      "NF-6001400:0",
+      "NF-6001500:0",
+      "NF-7006600:0",
+      "NF-8660000:0",
+      "NF-7330000:3",
+      "NF-7330000:0",
+      "NF-7330000:9",
+      "NF-7330000:1",
+      "NF-7330000:2",
+      "NF-7330000:5"
+    ],
+    "tankCore": [
+      "NF-6610400:0",
+      "NF-stat-vigor:0",
+      "NF-damage-reduction-all:0",
+      "NF-6002600:0",
+      "NF-6003000:0"
+    ]
+  },
+  "weaponCategories": [
+    [
+      "NF-7330000:3",
+      "NF-7080000:3"
+    ],
+    [
+      "NF-7330000:0",
+      "NF-7080000:0"
+    ],
+    [
+      "NF-7330000:9",
+      "NF-7080000:9"
+    ],
+    [
+      "NF-7330000:1",
+      "NF-7080000:1"
+    ],
+    [
+      "NF-7330000:2",
+      "NF-7080000:2"
+    ],
+    [
+      "NF-7330000:5",
+      "NF-7080000:5"
+    ]
+  ],
+  "conflictGroups": {
+    "allMeleeWeap": [
+      "NF-7330000:3",
+      "NF-7080000:3",
+      "NF-7330000:0",
+      "NF-7080000:0",
+      "NF-7330000:9",
+      "NF-7080000:9",
+      "NF-7330000:1",
+      "NF-7080000:1",
+      "NF-7330000:2",
+      "NF-7080000:2"
+    ],
+    "allBow": [
+      "NF-7330000:5",
+      "NF-7080000:5",
+      "NF-8340000:0"
+    ],
+    "meleeOnly": [
+      "NF-7006600:0",
+      "NF-6040100:0",
+      "NF-7150000:0",
+      "NF-7040200:0",
+      "NF-critical-cycle:0",
+      "NQ-jiahao-road:0",
+      "NF-8220000:0",
+      "NF-three-shields-hp:0"
+    ],
+    "spellOnly": [
+      "NF-6611200:0",
+      "NF-charged-spell-guard:0",
+      "NF-three-catalysts-fp:0",
+      "NF-outpost-resource-growth:0"
+    ],
+    "guardCounter": [
+      "NF-6040100:0",
+      "NF-7150000:0",
+      "NF-8220000:0",
+      "NF-three-shields-hp:0",
+      "NF-8652000:0"
+    ],
+    "potAtk": [
+      "NF-6040300:0"
+    ],
+    "potConflictTargets": [
+      "NF-7330000:3",
+      "NF-7330000:0",
+      "NF-7330000:9",
+      "NF-7330000:1",
+      "NF-7330000:2",
+      "NF-7330000:5",
+      "NF-8340000:0",
+      "NF-7006600:0",
+      "NF-6001400:0",
+      "NF-6040100:0",
+      "NF-7150000:0",
+      "NF-8220000:0",
+      "NF-three-shields-hp:0",
+      "NF-8652000:0",
+      "NF-7040200:0",
+      "NF-critical-cycle:0",
+      "NQ-jiahao-road:0"
+    ],
+    "critBuild": [
+      "NF-7040200:0",
+      "NF-critical-cycle:0",
+      "NQ-jiahao-road:0"
+    ],
+    "physMeleeExtra": [
+      "NF-7006600:0",
+      "NF-6001400:0"
+    ]
+  },
+  "conflictPairs": [
+    {
+      "label": "弓弩路线冲突",
+      "left": [
+        "allBow"
+      ],
+      "right": [
+        "allMeleeWeap",
+        "meleeOnly",
+        "spellOnly"
+      ]
+    },
+    {
+      "label": "法祷路线冲突",
+      "left": [
+        "spellOnly"
+      ],
+      "right": [
+        "allMeleeWeap",
+        "guardCounter",
+        "critBuild",
+        "potAtk",
+        "physMeleeExtra"
+      ]
+    },
+    {
+      "label": "道具路线冲突",
+      "left": [
+        "potAtk"
+      ],
+      "right": [
+        "potConflictTargets"
+      ]
+    },
+    {
+      "label": "防反路线冲突",
+      "left": [
+        "guardCounter"
+      ],
+      "right": [
+        "critBuild",
+        "allBow",
+        "spellOnly",
+        "potAtk"
+      ]
+    }
+  ],
+  "niches": [
+    {
+      "id": "axe",
+      "title": "斧槌与连枷",
+      "tag": "斧槌与连枷",
+      "tooltip": "清理带「斧槌与连枷」武器大类的遗物（125套样本 0 出场）",
+      "effects": [
+        "NF-7330000:1",
+        "NF-7080000:1"
+      ]
+    },
+    {
+      "id": "rain",
+      "title": "夜雨 · 圣杯瓶 · 大教堂",
+      "tag": "夜雨/圣杯瓶",
+      "tooltip": "清理带黑夜雨减伤、圣杯瓶恢复量、大教堂与锻造村任务的遗物",
+      "effects": [
+        "NF-rain-damage:0",
+        "NF-6611400:0",
+        "NF-outpost-health-growth:0"
+      ]
+    },
+    {
+      "id": "jiahao",
+      "title": "嘉豪处决流",
+      "tag": "嘉豪处决流",
+      "tooltip": "清理追踪者「嘉豪之路 / 强化致命一击 / 致命一击回大」相关遗物",
+      "effects": [
+        "NQ-jiahao-road:0",
+        "NF-7040200:0",
+        "NF-critical-cycle:0"
+      ]
+    },
+    {
+      "id": "curse",
+      "title": "五种诅咒流",
+      "tag": "诅咒流",
+      "tooltip": "清理腐败眷属/鲜血/严霜/深眠/癫火/黑夜诅咒相关遗物",
+      "effects": [
+        "NF-curse-rot-kin:0",
+        "NF-curse-blood:0",
+        "NF-curse-frost:0",
+        "NF-curse-sleep:0",
+        "NF-curse-madness:0",
+        "NF-fp-rest-madness:0"
+      ]
+    },
+    {
+      "id": "guard",
+      "title": "防反盾牌流",
+      "tag": "防反盾牌流",
+      "tooltip": "清理防御反击、防御强度、三面盾相关遗物",
+      "effects": [
+        "NF-6040100:0",
+        "NF-7150000:0",
+        "NF-8220000:0",
+        "NF-three-shields-hp:0",
+        "NF-8652000:0"
+      ]
+    },
+    {
+      "id": "lowhp",
+      "title": "红蓝泪低血流",
+      "tag": "红蓝泪低血",
+      "tooltip": "清理「血量偏低时提升攻击力 / 减伤率」相关遗物",
+      "effects": [
+        "NF-8660000:0",
+        "NF-7012300:0"
+      ]
+    },
+    {
+      "id": "fp",
+      "title": "专注法器流",
+      "tag": "专注法器流",
+      "tooltip": "清理专注值上限、减专注消耗、三法器、魔法师塔相关遗物",
+      "effects": [
+        "NF-6610500:0",
+        "NF-6610700:0",
+        "NF-three-catalysts-fp:0",
+        "NF-outpost-resource-growth:0",
+        "NF-stat-mind:0"
+      ]
+    }
+  ]
+}
